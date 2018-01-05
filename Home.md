@@ -2,7 +2,7 @@
 
 As Terumetal is quickly growing beyond what a single README can cover, more in-depth information will be added to the wiki here to help out players and modders alike understand the mod.
 
-(Very WIP; if you would like to assist send me a message on the Minetest Forum )
+(Very WIP; if you would like to assist send me--Terumoc-- a message on the Minetest Forum )
 
 ## Machines
 * Terumetal Alloy Smelter
