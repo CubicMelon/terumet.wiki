@@ -2,7 +2,7 @@ Thermese is the amazing result of infusing mese with molten terumetal and smelti
 
 |Alloy Smelter Recipe|-|Thermese Crystal|
 |-|-|-|
-|Mese Crystal|+ 10 flux|over 20 seconds|
+|Mese Crystal|+ 4 flux|over 10 seconds|
 
 Combining 9 Thermese Crystals together in a 3x3 pattern, like for most materials, creates a full block of it which is even more useful: Whole Thermese blocks can store heat over time by either placing them near to lava in the world, or directly cooking them in a furnace. Once they are heated up, they can then be used to reheat machinery in a renewable way via their fuel slot!
 
