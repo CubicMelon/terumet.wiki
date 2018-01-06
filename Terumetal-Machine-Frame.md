@@ -4,7 +4,7 @@ Since it is used to create the Alloy Smelter and that is the only way to create 
 
 ![Terumetal Frame Recipe](https://github.com/Terumoc/terumet/blob/master/tutorial/frame_recipe.PNG)
 
-|-|Text Recipe|-|
+|Crafting Recipe|3x3|_Terumetal Frame_|
 |-|-|-|
 |Terumetal Ingot|Terumetal Ingot|Terumetal Ingot|
 |Terumetal Ingot|Copper Block|Terumetal Ingot|
