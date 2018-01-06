@@ -5,7 +5,7 @@ As Terumetal is quickly growing beyond what a single README can cover, more in-d
 (Very WIP; if you would like to assist send me--Terumoc-- a message on the Minetest Forum )
 
 ## Machines
-* Terumetal Alloy Smelter
+* [[Terumetal Alloy Smelter]]
 * High-Temperature Furnace
 * Crystal Vulcanizer
 
@@ -21,9 +21,10 @@ As Terumetal is quickly growing beyond what a single README can cover, more in-d
 * Thermese
   * Heated Thermese Block
 * Machine Frames
-  * Terumetal Machine Frame
+  * [[Terumetal Machine Frame]]
   * Terusteel Machine Frame
   * Coreglass Machine Frame
 * Crystallized Material
   * Crystallized Copper, Tin, Iron, Gold
   * Crystallized Obsidian, Diamond
+* [[Coils]]
