@@ -17,8 +17,8 @@ As Terumetal is quickly growing beyond what a single README can cover, more in-d
 
 ## Materials
 * [[Terumetal]]
-* Teruceramic
-* Thermese
+* [[Teruceramic]]
+* [[Thermese]]
   * Heated Thermese Block
 * Machine Frames
   * [[Terumetal Machine Frame]]
