@@ -18,12 +18,12 @@ See [[Machine Heat]].
 Heat is used by the smelter both to melt flux and complete the alloying process. If in the middle of either of these heat runs out, the smelter will stop and provide a status message saying so.
 
 ### Flux
-The Alloy Smelter takes melted Terumetal and uses it as flux to create new alloys or materials. 
+The Alloy Smelter takes melted terumetal and uses it as flux to create new alloys or materials. 
 
-First, raw Terumetal lumps should be inserted to the left input slots to fill the internal tank shown as the meter on the left of the UI. 
+First, raw terumetal lumps should be inserted to the left input slots to fill the internal tank shown as the meter on the left of the UI. 
 Then, items to alloy that molten flux with can be inserted afterwards. If enough flux is in the tank, then the machine will begin its work. Once the process is finished, the result will be placed in the output on the right side of the UI.
 
 ## Moving the Machine
 All items contained in the smelter will be dropped if the machine itself is broken, including the contents of the flux tank! Unrealistically yet conveniently, all melted flux will be dropped as raw terumetal lumps and can be reused with only the heat and time spent to re-melt them later.
 
-The only loss that occurs is any heat in the machine, which unfortunately evaporates to nothing. When the machine is placed again, it will need to be heated once more.
+The only loss that occurs is any heat in the machine which unfortunately evaporates to nothing. When the machine is placed again it will need to be heated once more.
