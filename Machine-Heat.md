@@ -1,6 +1,6 @@
 All Terumetal mod machinery runs on heat energy as shown by a meter with a flame icon.
 
-Machines currently all have a fuel slot in the upper-right for providing heat them. Only two items in the Minetest world currently can give enough direct heat for powering machinery:
+Machines currently all have a fuel slot in the upper-right for providing heat to them. Only two items in the Minetest world currently can give enough direct heat for powering machinery:
 * Buckets of Lava
 * Heated [[Thermese]] Blocks
 
