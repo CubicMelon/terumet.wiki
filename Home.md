@@ -12,6 +12,7 @@ As Terumetal is quickly growing beyond what a single README can cover, more in-d
 ## Alloys
 * Terucopper
 * Terusteel
+* Teruchalcum
 * Terugold
 * Coreglass
 
@@ -19,7 +20,6 @@ As Terumetal is quickly growing beyond what a single README can cover, more in-d
 * [[Terumetal]]
 * [[Teruceramic]]
 * [[Thermese]]
-  * Heated Thermese Block
 * Machine Frames
   * [[Terumetal Machine Frame]]
   * Terusteel Machine Frame
