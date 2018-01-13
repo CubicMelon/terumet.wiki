@@ -6,8 +6,8 @@ As Terumetal is quickly growing beyond what a single README can cover, more in-d
 
 ## Machines
 * [[Terumetal Alloy Smelter]]
-* High-Temperature Furnace
-* Crystal Vulcanizer
+* [[High-Temperature Furnace]]
+* [[Crystal Vulcanizer]]
 
 ### Heaters
 * [[Furnace Heater]]
