@@ -12,6 +12,7 @@ As Terumetal is quickly growing beyond what a single README can cover, more in-d
 ### Heaters
 * * [[Furnace Heater]]
 * * [[Solar Heater]]
+
 All heaters are capable of transferring their own heat to adjacent heat machines and will do so automatically. If multiple eligible machines are adjacent, the heat they transfer each tick will be shared evenly. Heaters will not distribute to other heaters.
 
 ## Alloys
