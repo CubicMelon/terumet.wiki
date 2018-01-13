@@ -10,8 +10,8 @@ As Terumetal is quickly growing beyond what a single README can cover, more in-d
 * Crystal Vulcanizer
 
 ### Heaters
-* * [[Furnace Heater]]
-* * [[Solar Heater]]
+* [[Furnace Heater]]
+* [[Solar Heater]]
 
 All heaters are capable of transferring their own heat to adjacent heat machines and will do so automatically. If multiple eligible machines are adjacent, the heat they transfer each tick will be shared evenly--by "eligible", that means not counting machines full on heat, or that is another heater.
 
