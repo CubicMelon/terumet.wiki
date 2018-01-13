@@ -1,4 +1,4 @@
-The Terumetal Machine Frame provides the foundation of a single machine, the [[Terumetal Alloy Smelter]].
+The Terumetal Machine Frame provides the foundation of the two most basic machines, the [[Terumetal Alloy Smelter]] and [[Furnace Heater]].
 
 Since it is used to create the Alloy Smelter and that is the only way to create further alloys, it is fairly simple to make:
 
