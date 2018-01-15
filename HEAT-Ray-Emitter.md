@@ -10,7 +10,7 @@ When scanning, the emitter will continue to follow the ray's path until the scan
 
 If a machine is not found, then it will restart from the beginning, to see if the potential ray path has changed.
 
-If a target machine is found, then it will immediately verify a lack of any obstruction before firing a (normally) visible beam at it.
+If a target machine is found, then it will immediately verify a lack of any obstruction before firing a (normally) visible beam at it and providing that machine with heat.
 
 The ray can only travel straight unless the path is changed by [[HEAT Ray Reflector]]s.
 
