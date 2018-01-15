@@ -2,6 +2,8 @@ A High Energy Alpha-wave Transmission Ray Emitter (HEAT Ray Emitter, for short) 
 
 The emitter will accept heat into its storage like any other machine, and then once it contains enough heat to fire a ray it will periodically do a ray scan outward from its emitter side to find a target. The side that emits the ray is brightly decorated, visible from all sides except the back, and has a small circular opening.
 
+To rotate an emitter to the correct orientation, you can use a standard Minetest screwdriver and right-click it to rotate it. Hold SHIFT to prevent the GUI from appearing while clicking with the screwdriver to successfully rotate it.
+
 When scanning, the emitter will continue to follow the ray's path until the scan finds:
 * An obstruction (any node that does not allow light to pass)
 * An unloaded area
