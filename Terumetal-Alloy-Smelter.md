@@ -24,6 +24,6 @@ First, raw terumetal lumps should be inserted to the left input slots to fill th
 Then, items to alloy that molten flux with can be inserted afterwards. If enough flux is in the tank, then the machine will begin its work. Once the process is finished, the result will be placed in the output on the right side of the UI.
 
 ## Moving the Machine
-All items contained in the smelter will be dropped if the machine itself is broken, including the contents of the flux tank! Unrealistically yet conveniently, all melted flux will be dropped as raw terumetal lumps and can be reused with only the heat and time spent to re-melt them later.
+All items contained in the smelter will be dropped if the machine itself is broken, including the contents of the flux tank! Unrealistically yet conveniently, all melted flux will be dropped as Crystallized Terumetal and can be reused with only the heat and time spent to re-melt them later.
 
 The only loss that occurs is any heat in the machine which unfortunately evaporates to nothing. When the machine is placed again it will need to be heated once more.
