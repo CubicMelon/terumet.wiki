@@ -10,7 +10,9 @@ Heated thermese blocks are a renewable source of heat, but are a bit slower beca
 
 ## External Heaters
 
-External heaters are necessary for more advanced machinery as they do not have the space to spare for fuel-using machinery themselves. On the plus side, machines that are created solely for the purpose of generating heat are more efficient at doing so. Unless deactivated specifically by the transfer button on their UI, all External Heaters will "push" heat to adjacent machinery that needs it.
+External heaters are necessary for more advanced machinery as they do not have the space to spare for fuel-using machinery themselves. On the plus side, machines that are created solely for the purpose of generating heat are more efficient at doing so. 
+
+All heaters are capable of transferring their own heat to adjacent heat machines and will do so automatically. If multiple eligible machines are adjacent, the heat they transfer each tick will be shared evenly. This will happen unless adjacent heat transfer is deactivated specifically by the transfer button on the Heater's UI or on the target machine's UI.
 
 The three External Heaters are as follows:
 * Tier 1: [[Furnace Heater]] - Generates heat from any furnace fuel
