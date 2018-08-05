@@ -12,10 +12,9 @@ As Terumetal is quickly growing beyond what a single README can cover, more in-d
 ### Heaters
 * [[Furnace Heater]]
 * [[Solar Heater]]
+* [[EEE Heater]]
 
-All heaters are capable of transferring their own heat to adjacent heat machines and will do so automatically. If multiple eligible machines are adjacent, the heat they transfer each tick will be shared evenly--by "eligible", that means not counting machines full on heat, or that is another heater.
-
-## Heat Storage & Transfer
+## Heat Storage & Transfer - [[Machine Heat]]
 * [[Thermal Distributor]]
 * [[Thermobox]]
 * [[HEAT Ray Emitter]]
