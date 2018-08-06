@@ -42,3 +42,7 @@ As Terumetal is quickly growing beyond what a single README can cover, more in-d
   * Crystallized Copper, Tin, Iron, Gold
   * Crystallized Obsidian, Diamond
 * [[Coils]]
+
+## Mod Interaction
+* [[Unified Inventory]]
+* [[Techpack Tubelib]]
