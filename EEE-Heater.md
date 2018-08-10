@@ -21,9 +21,9 @@ An important note to be made about the EEE Heater is that it cannot work without
 
 |Crafting Recipe|3x3|_Entropy Crystal_|
 |-|-|-|
-|Crystallized Obsidian|Crystallized Mese|Crystallized Obsidian|
+|Obsidian Grit|Crystallized Mese|Obsidian Grit|
 |Crystallized Mese|Crystallized Diamond|Crystallized Mese|
-|Crystallized Obsidian|Crystallized Mese|Crystallized Obsidian|
+|Obsidian Grit|Crystallized Mese|Obsidian Grit|
 
 |Crafting Recipe|3x3|_Entropy Matrix_|
 |-|-|-|
