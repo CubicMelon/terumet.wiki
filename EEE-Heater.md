@@ -28,7 +28,7 @@ An important note to be made about the EEE Heater is that it cannot work without
 |Crafting Recipe|3x3|_Entropy Matrix_|
 |-|-|-|
 |Entropy Crystal|Entropy Crystal|Entropy Crystal|
-|Entropy Crystal|Entropy Crystal|Entropy Crystal|
+|Entropy Crystal|Diamond Block|Entropy Crystal|
 |Entropy Crystal|Entropy Crystal|Entropy Crystal|
 
 Thankfully once created this Entropy Matrix can be used and reused infinitely.
