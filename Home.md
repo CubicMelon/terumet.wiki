@@ -37,6 +37,8 @@ As Terumetal is quickly growing beyond what a single README can cover, more in-d
 * Coreglass
 
 ## Materials
+* [[Pressed Wood]]
+* [[Plant Glue]]
 * [[Terumetal]]
 * [[Teruceramic]]
 * [[Thermese]]
