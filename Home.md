@@ -31,6 +31,7 @@ As Terumetal is quickly growing beyond what a single README can cover, more in-d
 
 ## Alloys
 * Terucopper
+* Terutin (_no tools_)
 * Terusteel
 * Teruchalcum
 * Terugold
