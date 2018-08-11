@@ -15,10 +15,16 @@ As Terumetal is quickly growing beyond what a single README can cover, more in-d
 * [[EEE Heater]]
 
 ## Heat Storage & Transfer - [[Machine Heat]]
-* [[Thermal Distributor]]
-* [[Thermobox]]
-* [[HEAT Ray Emitter]]
-* [[HEAT Ray Reflector]]
+* Adjacent Transfer
+* * [[Thermal Distributor]]
+* * [[Thermobox]]
+* Heatline Transfer (short-medium range)
+* * [[Heatline Distributor]]
+* * [[Heatline]]
+* * [[Heatline Blocks]]
+* HEAT Ray Transfer (any range)
+* * [[HEAT Ray Emitter]]
+* * [[HEAT Ray Reflector]]
 
 ## Unique Tools
 * [[Ore-cutting Saw]]
