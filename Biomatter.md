@@ -4,4 +4,4 @@ Nearly any vegetative plant matter such as shrubs, grasses, flowers, leaves as w
 
 Biomatter can act as a fuel in furnaces or anything else that needs something to burn like coal. It has a slightly less burn time than coal but it is much more renewable.
 
-It can be used as an ingredient to make [[Plant Glue]] when mixed thoroughly with water.
+It can also be used as an ingredient to make [[Plant Glue]] when mixed thoroughly with water.
