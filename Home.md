@@ -6,8 +6,12 @@ As Terumetal is quickly growing beyond what a single README can cover, more in-d
 
 ## Machines
 * [[Terumetal Alloy Smelter]]
+* [[Lava Melter]]
+* [[Expansion Crusher]]
 * [[High-Temperature Furnace]]
+* [[Equipment Reformer]]
 * [[Crystal Vulcanizer]]
+* [[Mese Garden]]
 
 ### Heaters
 * [[Furnace Heater]]
