@@ -2,4 +2,6 @@ Heatlines are a conduit for transmitting heat energy across a distance made of c
 
 When not connected to a Distributor, they have no active function and can be used cosmetically, if that's your thing.
 
-With default settings they can transfer heat up to 36 blocks from its source. If a connection exceeds that distance, periodic puffs of smoke will emerge from the very block it exceeds that maximum as a warning.
+With default settings they can transfer heat up to 36 blocks from its source. If a connection exceeds that distance, periodic puffs of steam will emerge from the very block it exceeds that maximum as a warning.
+
+If you want something solid that also acts as heatline, see [[Heatline Block]].
