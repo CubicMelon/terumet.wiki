@@ -85,4 +85,4 @@ Registering the effects of a node being drained by the EEE Heater in a mod witho
 ## Custom Heat-based Machine
 
 `terumet.register_heat_machine( id, {data...} )
-(lots to document, coming soon... see "tmapisample" subfolder for example mod implementing this with copious comments)
+(lots to document, coming soon... see [tmapisample mod](https://github.com/Terumoc/terumet/tree/master/tmapisample) subfolder for example mod implementing this with copious comments)
