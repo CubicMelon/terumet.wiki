@@ -55,7 +55,7 @@ Registering a new [[Terumetal Alloy Smelter]] recipe in a mod without modifying 
 **flux**: Integer value of Terumetal Flux units required to be consumed from the tank to process
 
 ## Crystallizer Recipes and Crystallized Items
-Registering an item that can be processed into 2 or 3 Crystallized items via Crystal Vulcanizer - both adds the recipe and registers the crystallized item:
+Registering an item that can be processed into 2 or 3 Crystallized items via [[Crystal Vulcanizer]] - both adds the recipe and registers the crystallized item:
 
 `terumet.register_crystal({suffix, color, name, source, cooking_result})` - argument is table with below keys
 
@@ -68,3 +68,19 @@ Registering an item that can be processed into 2 or 3 Crystallized items via Cry
 **source**: Itemstack string of source item consumed by Crystal Vulcanizer to create crystallized items
 
 **cooking_result**: Itemstack string of what is created by cooking the crystallized item. *NOTE*: the cooking_result and source should NOT be the same unless you wish to allow infinite creation of this item via the Vulcanizer!
+
+## Node Affected by [[EEE Heater]]
+Registering the effects of a node being drained by the EEE Heater in a mod without modifying options.lua:
+
+`terumet.register_entropic_node({node, hu_per_s, extract_time, [change_to]})` - argument is table with below keys
+
+**node**: String id of node
+
+**hu_per_s**: Integer amount of Heat Units extracted per second
+
+**extract_time**: Float time in seconds to fully extract node
+
+**[change_to]** (optional): String id of what node to change the node into after extraction (ex: change_to='air' to destroy node after extraction)
+
+## Custom Heat-based Machine
+(lots to document, coming soon)
