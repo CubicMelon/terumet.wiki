@@ -25,4 +25,6 @@ Once Tier 2 or Tier 3 machinery are within your grasp, it is likely you have man
 
 The simplest way to distribute heat via adjacent connections are the [[Thermobox]] and [[Thermal Distributor]]. The Thermobox also acts as a high-capacity battery for heat storage.
 
-The more expense and long-distance way to transfer heat is via the [[HEAT Ray Emitter]] and [[HEAT Ray Reflector]]s which can send large amounts of heat energy through the air to a machine at the destination of its ray.
+The next level of heat distribution is over [[Heatlines]], controlled by a [[Heatline Distributor]]. This allows short and medium range transfer of heat quickly and efficiently.
+
+The most expensive and long-distance way to transfer heat is via the [[HEAT Ray Emitter]] and [[HEAT Ray Reflector]]s which can send large amounts of heat energy through the air to a machine at the destination of its ray.
