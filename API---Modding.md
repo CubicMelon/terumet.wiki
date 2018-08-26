@@ -83,4 +83,6 @@ Registering the effects of a node being drained by the EEE Heater in a mod witho
 **[change_to]** (optional): String id of what node to change the node into after extraction (ex: change_to='air' to destroy node after extraction)
 
 ## Custom Heat-based Machine
-(lots to document, coming soon)
+
+`terumet.register_heat_machine( id, {data...} )
+(lots to document, coming soon... see "tmapisample" subfolder for example mod implementing this with copious comments)
