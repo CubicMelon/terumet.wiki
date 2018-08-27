@@ -26,4 +26,4 @@ Then, items to alloy that molten flux with can be inserted afterwards. If enough
 ## Moving the Machine
 All items contained in the smelter will be dropped if the machine itself is broken, including the contents of the flux tank! Unrealistically yet conveniently, all melted flux will be dropped as Crystallized Terumetal and can be reused with only the heat and time spent to re-melt them later.
 
-The only loss that occurs is any heat in the machine which unfortunately evaporates to nothing. When the machine is placed again it will need to be heated once more.
+All Terumetal machines retain the heat in them when broken and picked up and the Alloy Smelter is no exception.
