@@ -59,3 +59,4 @@ As Terumetal is quickly growing beyond what a single README can cover, more in-d
 ## Mod Interaction
 * [[Unified Inventory]]
 * [[Techpack Tubelib]]
+* [[Modding API]]
