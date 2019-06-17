@@ -1,12 +1,15 @@
 All Terumetal mod machinery runs on heat energy as shown by a meter with a flame icon.
 
-Early and simple machines have a fuel slot in the upper-left for providing heat to them directly. Only two items in the Minetest world currently can give enough direct heat for powering machinery:
-* Buckets of Lava
-* Heated [[Thermese]] Blocks
+Early and simple machines have a Heat In slot in the upper-left for providing heat to them directly. You can insert one of the following and receive the related item back once the heat enters the machine:
+* Bucket of Lava -> Empty Bucket
+* Copper Heat Battery (Full) -> Copper Heat Battery (Empty)
+* Thermese Heat Battery (Full) -> Thermese Heat Battery (Empty)
 
 Buckets of lava are fairly self-explanatory; they will provide a large boost to heat and return the empty bucket at the cost of losing the lava.
 
-Heated thermese blocks are a renewable source of heat, but are a bit slower because they provide less heat than lava itself. When used as a heat source in a machine, the Thermese Block drained of its heat is returned.
+Heat Batteries are a more renewable method of adding or transferring heat between machines. Copper batteries hold an amount of heat equal to burning a piece of coal and can be made without any alloying, thus they make a good beginning way to heat machines. Thermese batteries are an efficient way to transfer a much larger amount of heat through a single item as they hold an amount equal to burning a whole block of coal.
+
+Heat Batteries can be filled by either "cooking" them in a furnace, or by placing an empty battery in the "Heat Out" slot of heaters or storage machines.
 
 ## External Heaters
 
