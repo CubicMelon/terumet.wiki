@@ -23,6 +23,9 @@ The Alloy Smelter takes melted terumetal and uses it as flux to create new alloy
 First, raw terumetal lumps should be inserted to the left input slots to fill the internal tank shown as the meter on the left of the UI. 
 Then, items to alloy that molten flux with can be inserted afterwards. If enough flux is in the tank, then the machine will begin its work. Once the process is finished, the result will be placed in the output on the right side of the UI.
 
+### Recipes
+See [[Alloy Smelter Recipes]]
+
 ## Moving the Machine
 All items contained in the smelter will be dropped if the machine itself is broken, including the contents of the flux tank! Unrealistically yet conveniently, all melted flux will be dropped as Crystallized Terumetal and can be reused with only the heat and time spent to re-melt them later. Note that 1 Crystallized Terumetal produces two flux. When the machine is broken, you will get 1 Crystallized Terumetal per 2 flux, rounded down.
 
