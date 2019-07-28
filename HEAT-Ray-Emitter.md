@@ -7,7 +7,7 @@ To rotate an emitter to the correct orientation, you can use a standard Minetest
 When scanning, the emitter will continue to follow the ray's path until the scan finds:
 * An obstruction (any node that does not allow light to pass)
 * An unloaded area
-* A point that exceeds the maximum HEAT ray range.
+* A point that exceeds the maximum HEAT ray range. (1000 blocks default)
 * Or, of course, a target machine
 
 If a machine is not found, then it will restart from the beginning, to see if the potential ray path has changed.
